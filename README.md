@@ -7,13 +7,14 @@ annotation and recording application.
 
 | Platform | Version | Architecture | File |
 | --- | --- | --- | --- |
-| Windows 10/11 | 1.0.10 | x64 | [EasyShot-Setup-1.0.10.exe](https://github.com/Knignt9/easyshot-releases/releases/download/v1.0.10/EasyShot-Setup-1.0.10.exe) |
+| Windows 10/11 | 1.0.11 | x64 | [EasyShot-Setup-1.0.11.exe](https://github.com/Knignt9/easyshot-releases/releases/download/v1.0.11/EasyShot-Setup-1.0.11.exe) |
 | macOS | 1.0.1 | Apple Silicon (arm64) | pending |
 
-Windows SHA256: `f0556a8ce084d82c02412fa55bd5f1737cab364ace1ef9f3f1c30fd74bc593e8`
+Windows SHA256: `93bd922c15880c387ac337f1f7eeb06b1cf48d3c6ffa6a7adab817cdcf50bd11`
 
-See the [v1.0.10 release](https://github.com/Knignt9/easyshot-releases/releases/tag/v1.0.10)
+See the [v1.0.11 release](https://github.com/Knignt9/easyshot-releases/releases/tag/v1.0.11)
 for assets and per-platform notes. The previous
+[v1.0.10 release](https://github.com/Knignt9/easyshot-releases/releases/tag/v1.0.10),
 [v1.0.9 release](https://github.com/Knignt9/easyshot-releases/releases/tag/v1.0.9),
 [v1.0.8 release](https://github.com/Knignt9/easyshot-releases/releases/tag/v1.0.8),
 [v1.0.7 release](https://github.com/Knignt9/easyshot-releases/releases/tag/v1.0.7),
@@ -36,7 +37,7 @@ and platform notes.
 
 ## Platform status
 
-- Windows x64: 1.0.10 evaluation build with in-app update checks. The installer is
+- Windows x64: 1.0.11 evaluation build with in-app update checks and an optional loopback-only MCP interface for AI agents. The installer is
   unsigned, so Windows SmartScreen will warn; this is not a production release.
 - macOS Apple Silicon: internal evaluation builds; formal Developer ID signing,
   notarization and release acceptance are pending.
